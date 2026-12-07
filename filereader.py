@@ -1,4 +1,3 @@
-
 import pandas as pd
 
 def file_reader(file_uploaded):
